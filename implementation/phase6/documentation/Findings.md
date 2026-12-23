@@ -1,0 +1,4 @@
+# Findings
+Naive forecasting performed best in the rolling one-month comparison (45.00% WAPE), ahead of trailing three-month mean (51.03%) and seasonal naive (113.85%). All errors are substantial; the historical six-month projection should be treated as a benchmark only. The evaluation window spans changing trading conditions but the data cannot establish their causes.
+
+2019 estimated revenue was $18,264,382.48 and COGS $7,566,643.58, leaving gross profit $10,697,738.90. Under the illustrative assumptions of 3% higher price, 2% lower volume and 4% higher unit cost, estimated gross profit rises by approximately $26,406 while margin falls from 58.57% to 58.17%. This demonstrates why managers should examine absolute profit and margin together. Assumptions are not observed customer responses. Test plausible volume responses before proposing price changes.

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "1c09bcd3adaa8506a96e",
+  "position": {
+    "x": 959.1798857602306,
+    "y": 46.655387862443263,
+    "z": 40002,
+    "height": 60.377560763161867,
+    "width": 300.51558652573749,
+    "tabOrder": 40002
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Hypothetical price, volume and cost adjustments. Results are not forecasts.",
+                    "textStyle": {
+                      "fontSize": "11pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

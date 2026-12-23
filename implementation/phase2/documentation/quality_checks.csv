@@ -1,0 +1,13 @@
+Check,Observed,Expected,Status
+Duplicate order-line keys,0,0,PASS
+Unmatched customer,0,0,PASS
+Unmatched product,0,0,PASS
+Unmatched store,0,0,PASS
+Unmatched FX,0,0,PASS
+Nonpositive quantity,0,0,PASS
+Negative delivery days,0,0,PASS
+Unexpected delivery null/presence,0,0,PASS
+Sales row count,62884,62884,PASS
+Missing delivery dates,49719,49719,EXPECTED
+Missing store area,1,1,EXPECTED
+Missing customer state codes (empty strings),0,0,PASS

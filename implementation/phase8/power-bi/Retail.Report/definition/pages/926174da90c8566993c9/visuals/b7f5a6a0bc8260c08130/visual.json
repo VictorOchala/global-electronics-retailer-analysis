@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "b7f5a6a0bc8260c08130",
+  "position": {
+    "x": 713.55299083736747,
+    "y": 59.005343473090008,
+    "z": 21002,
+    "height": 57.633126183018142,
+    "width": 566.72574079967842,
+    "tabOrder": 21002
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Customer segmentation snapshot as at 20 February 2021. Based on full observed history.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#64748b"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+Page,Title,Type,Fields,X,Y,Width,Height
+01 Executive performance,Year,slicer,Values: DimDate[Year],20,15,220,92
+01 Executive performance,Channel,slicer,Values: DimStore[Channel],260,15,220,92
+01 Executive performance,Estimated Revenue USD,card,Values: FactSales[Estimated Revenue USD],20,120,240,112
+01 Executive performance,Estimated Gross Profit USD,card,Values: FactSales[Estimated Gross Profit USD],270,120,240,112
+01 Executive performance,Estimated Gross Margin,card,Values: FactSales[Estimated Gross Margin],520,120,240,112
+01 Executive performance,Orders,card,Values: FactSales[Orders],770,120,240,112
+01 Executive performance,Active Customers,card,Values: FactSales[Active Customers],1020,120,240,112
+01 Executive performance,Monthly estimated revenue and profit,lineChart,"Category: DimDate[YearMonth]; Y: FactSales[Estimated Revenue USD], FactSales[Estimated Gross Profit USD]",20,250,820,450
+01 Executive performance,Gross profit by category,barChart,Category: DimProduct[Category]; Y: FactSales[Estimated Gross Profit USD],855,250,405,450
+02 Product and market,Year,slicer,Values: DimDate[Year],20,15,220,92
+02 Product and market,Category,slicer,Values: DimProduct[Category],260,15,220,92
+02 Product and market,Channel,slicer,Values: DimStore[Channel],500,15,220,92
+02 Product and market,Estimated revenue by category,barChart,Category: DimProduct[Category]; Y: FactSales[Estimated Revenue USD],20,120,610,280
+02 Product and market,Gross margin by category,barChart,Category: DimProduct[Category]; Y: FactSales[Estimated Gross Margin],645,120,615,280
+02 Product and market,Gross profit by store country,barChart,Category: DimStore[Country]; Y: FactSales[Estimated Gross Profit USD],20,415,610,285
+02 Product and market,Revenue by customer country,barChart,Category: DimCustomer[Country]; Y: FactSales[Estimated Revenue USD],645,415,615,285
+03 Customer intelligence (snapshot),RFM Customers,card,Values: CustomerRFM[RFM Customers],20,20,240,112
+03 Customer intelligence (snapshot),RFM Revenue USD,card,Values: CustomerRFM[RFM Revenue USD],270,20,240,112
+03 Customer intelligence (snapshot),RFM Profit USD,card,Values: CustomerRFM[RFM Profit USD],520,20,240,112
+03 Customer intelligence (snapshot),Customers by RFM segment,barChart,Category: CustomerRFM[Segment]; Y: CustomerRFM[RFM Customers],20,150,610,250
+03 Customer intelligence (snapshot),Revenue by RFM segment,barChart,Category: CustomerRFM[Segment]; Y: CustomerRFM[RFM Revenue USD],645,150,615,250
+03 Customer intelligence (snapshot),Weighted retention by month offset,lineChart,Category: CohortLong[MonthOffset]; Y: CohortLong[Cohort Retention],20,415,1240,285
+04 Channel and delivery,Year,slicer,Values: DimDate[Year],20,15,220,92
+04 Channel and delivery,Average Delivery Days per Line,card,Values: FactSales[Average Delivery Days per Line],260,15,320,112
+04 Channel and delivery,Online Revenue Share,card,Values: FactSales[Online Revenue Share],600,15,280,112
+04 Channel and delivery,Delivery days by month (line-weighted),lineChart,Category: DimDate[YearMonth]; Y: FactSales[Average Delivery Days per Line],20,150,1240,270
+04 Channel and delivery,Revenue by channel,barChart,Category: DimStore[Channel]; Y: FactSales[Estimated Revenue USD],20,435,610,265
+04 Channel and delivery,Orders by channel,barChart,Category: DimStore[Channel]; Y: FactSales[Orders],645,435,615,265
+05 Scenario simulator,Year,slicer,Values: DimDate[Year],20,15,220,92
+05 Scenario simulator,Estimated Revenue USD,card,Values: FactSales[Estimated Revenue USD],20,125,240,112
+05 Scenario simulator,Scenario Revenue USD,card,Values: FactSales[Scenario Revenue USD],270,125,240,112
+05 Scenario simulator,Estimated Gross Profit USD,card,Values: FactSales[Estimated Gross Profit USD],520,125,240,112
+05 Scenario simulator,Scenario Profit USD,card,Values: FactSales[Scenario Profit USD],770,125,240,112
+05 Scenario simulator,Scenario Margin,card,Values: FactSales[Scenario Margin],1020,125,240,112
+05 Scenario simulator,Baseline and scenario profit by category,clusteredColumnChart,"Category: DimProduct[Category]; Y: FactSales[Estimated Gross Profit USD], FactSales[Scenario Profit USD]",20,260,1240,440
+05 Scenario simulator,Price change,slicer,Values: PriceChange[Change],260,15,220,92
+05 Scenario simulator,Volume change,slicer,Values: VolumeChange[Change],500,15,220,92
+05 Scenario simulator,Cost change,slicer,Values: CostChange[Change],740,15,220,92

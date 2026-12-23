@@ -1,0 +1,4 @@
+> Historical development guide. For the final tested deliverables, current setup and limitations, use the root README, REPRODUCE.md and DESKTOP_TEST_RESULTS.md. Private intermediate files are not included. Do not regenerate over the tested PBIP.
+
+# Global Electronics Retailer | Phase 3
+Open documentation/Replication_Guide.md first, then KPI_Validation.xlsx. The data folder includes the five complete model tables from Phase 2. Power Query scripts import them into Excel and Power BI using a DataFolder parameter. The shared DAX library defines measures and the model documentation specifies relationships. The workbook contains independently computed validation totals, not native Power Pivot relationships. The native models require desktop implementation and testing. No original customer names or birth dates are included. Verify dataset redistribution rights before publishing publicly.

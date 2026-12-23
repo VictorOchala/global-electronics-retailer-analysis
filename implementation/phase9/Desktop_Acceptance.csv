@@ -1,0 +1,14 @@
+ID,Area,Acceptance criterion,Status,Evidence,Notes
+1,Excel,All six workbooks open and recalculate; Phase 3 missing cache resolves,PARTIAL,DESKTOP_TEST_RESULTS.md (repository root),Final workbook tested; other five not re-tested.
+2,Excel,18 year/channel selections match KPI cube,PARTIAL,DESKTOP_TEST_RESULTS.md (repository root),"2019 All/Online and 2021 All tested, not all 18."
+3,Excel,"Category, market and month charts match cube",PARTIAL,DESKTOP_TEST_RESULTS.md (repository root),Visible charts and selected filters checked; not every exact chart value.
+4,Excel,Scenario zero and +10% price tests; invalid inputs handled,PARTIAL,DESKTOP_TEST_RESULTS.md (repository root),"Valid inputs tested, invalid-input validation outstanding."
+5,Power BI,PBIP opens or manual reconstruction succeeds,PASS,DESKTOP_TEST_RESULTS.md (repository root),Owner opened after version schema correction.
+6,Power BI,Refresh succeeds and full-history cards reconcile,PASS,DESKTOP_TEST_RESULTS.md (repository root),Owner applied refresh and reconciled displayed totals.
+7,Power BI,2019 and channel filters match Excel,PASS,DESKTOP_TEST_RESULTS.md (repository root),2019 Online agreed at displayed precision.
+8,Power BI,Relationships and visual interactions behave as intended,PARTIAL,DESKTOP_TEST_RESULTS.md (repository root),Selected slicer and visual interactions tested; no exhaustive relationship tests.
+9,Power BI,Cohort and customer snapshot behaviour is clear,PASS,DESKTOP_TEST_RESULTS.md (repository root),Champions selection and independent cohort chart checked.
+10,Power BI,Scenario parameter tests pass,PASS,DESKTOP_TEST_RESULTS.md (repository root),2019 +10/+5/+5 test; strict single-select and 0% defaults inspected in saved definitions.
+11,Both,Comparable-period filters and incomplete periods correct,PARTIAL,DESKTOP_TEST_RESULTS.md (repository root),2021 Excel chart checked; broader comparable-period tests not run.
+12,Both,Controlled refresh test and restored totals reconcile,PENDING,DESKTOP_TEST_RESULTS.md (repository root),No controlled change of source data tested.
+13,Publication,Redistribution terms verified and personal data excluded,PARTIAL,DATA_SOURCE_AND_LICENCE.md (repository root),Maven public domain designation reviewed; original licence limitation noted; publication copies sanitised.

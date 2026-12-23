@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "cbe00d907478d598d259",
+  "position": {
+    "x": 478.90383423507933,
+    "y": 56.260908892946283,
+    "z": 10000,
+    "height": 37.049866831940236,
+    "width": 675.13090671535542,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "January 2016 to February 2021 | February 2021 is incomplete. Financial figures are estimated in USD.",
+                    "textStyle": {
+                      "fontSize": "11pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

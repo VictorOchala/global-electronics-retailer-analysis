@@ -1,0 +1,1041 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"FactSales\",\"DimCustomer\",\"DimProduct\",\"DimStore\",\"DimDate\",\"CustomerRFM\",\"CohortLong\",\"MonthlyHistory\",\"PriceChange\",\"VolumeChange\",\"CostChange\",\"DataFolder\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ],
+        "expression": "\"C:\\REPLACE_ME\\data\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "kind": "m",
+        "lineageTag": "0c77153c-0e47-4900-869f-cd01a75d27be"
+      }
+    ],
+    "relationships": [
+      {
+        "name": "5eeeb54c-4386-5671-941c-2ff56eb79990",
+        "fromColumn": "CustomerKey",
+        "fromTable": "FactSales",
+        "toColumn": "CustomerKey",
+        "toTable": "DimCustomer"
+      },
+      {
+        "name": "573552ed-dcb3-54b8-9a87-13f9c9542596",
+        "fromColumn": "ProductKey",
+        "fromTable": "FactSales",
+        "toColumn": "ProductKey",
+        "toTable": "DimProduct"
+      },
+      {
+        "name": "ce031ba8-b57a-52a4-a494-d0573445c9cd",
+        "fromColumn": "StoreKey",
+        "fromTable": "FactSales",
+        "toColumn": "StoreKey",
+        "toTable": "DimStore"
+      },
+      {
+        "name": "551d8fb6-2d76-59f9-b4ed-c58f2252a4b2",
+        "fromColumn": "OrderDate",
+        "fromTable": "FactSales",
+        "toColumn": "Date",
+        "toTable": "DimDate"
+      }
+    ],
+    "sourceQueryCulture": "en-GB",
+    "tables": [
+      {
+        "name": "FactSales",
+        "columns": [
+          {
+            "name": "OrderNumber",
+            "dataType": "int64",
+            "lineageTag": "87057940-3501-44db-a156-70051ec5f830",
+            "sourceColumn": "OrderNumber",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "LineItem",
+            "dataType": "int64",
+            "lineageTag": "8280bcb2-9a55-4773-b2a0-c2c1a2a3ad25",
+            "sourceColumn": "LineItem",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "OrderDate",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "91e9619f-7289-4557-acae-fd2b314e52e6",
+            "sourceColumn": "OrderDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DeliveryDate",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "f0190932-a7ae-4fd4-8b06-8f26e4bede87",
+            "sourceColumn": "DeliveryDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CustomerKey",
+            "dataType": "int64",
+            "lineageTag": "13dbf9a7-3163-41e8-b936-d28a212fdf75",
+            "sourceColumn": "CustomerKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "StoreKey",
+            "dataType": "int64",
+            "lineageTag": "ed8f0319-8303-4da9-a479-11b954c8c232",
+            "sourceColumn": "StoreKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProductKey",
+            "dataType": "int64",
+            "lineageTag": "2d3188a3-c7bf-44a9-a438-161c79900881",
+            "sourceColumn": "ProductKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quantity",
+            "dataType": "int64",
+            "lineageTag": "1bf606cc-99aa-4e16-93a8-9cf23046b157",
+            "sourceColumn": "Quantity",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CurrencyCode",
+            "dataType": "string",
+            "lineageTag": "cd0393e6-2e37-4d7d-963b-c3391cf9fc0d",
+            "sourceColumn": "CurrencyCode",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Exchange",
+            "dataType": "double",
+            "lineageTag": "562aa3ce-8429-4be6-9c8a-8005cae76c20",
+            "sourceColumn": "Exchange",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "UnitPriceUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "c5e6e05d-dd5e-4cf5-a000-b034068b98c6",
+            "sourceColumn": "UnitPriceUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "UnitCostUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "2cbcf41b-1c3f-4849-be14-8123bbf9f1b6",
+            "sourceColumn": "UnitCostUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstimatedRevenueUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "9c0b2103-e982-417a-ad4c-a941f0c4cbde",
+            "sourceColumn": "EstimatedRevenueUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstimatedCOGSUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "8897b83e-779b-4800-916e-ef90e382368f",
+            "sourceColumn": "EstimatedCOGSUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstimatedGrossProfitUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "13e49ec2-5099-44f8-9385-d0eda76e50b6",
+            "sourceColumn": "EstimatedGrossProfitUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstimatedRevenueLocal",
+            "dataType": "double",
+            "lineageTag": "48e802dc-3f29-4555-aefc-c82eaaacd185",
+            "sourceColumn": "EstimatedRevenueLocal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DeliveryDays",
+            "dataType": "int64",
+            "lineageTag": "7d2ddaf9-5596-419a-8b6c-3dd7cd12cfb1",
+            "sourceColumn": "DeliveryDays",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "0351ac9b-e0a0-4fc4-840d-ceadb27396cd",
+        "measures": [
+          {
+            "name": "Estimated Revenue USD",
+            "expression": "SUM(FactSales[EstimatedRevenueUSD])",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "19ab2fc6-494e-4f39-b3ac-6243be0b1294"
+          },
+          {
+            "name": "Estimated COGS USD",
+            "expression": "SUM(FactSales[EstimatedCOGSUSD])",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "c4a3e75a-c6ba-40bb-870e-d9d18f210bb8"
+          },
+          {
+            "name": "Estimated Gross Profit USD",
+            "expression": "[Estimated Revenue USD] - [Estimated COGS USD]",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "4304b2b9-f044-462a-b842-07637e6f6fa1"
+          },
+          {
+            "name": "Estimated Gross Margin",
+            "expression": "DIVIDE([Estimated Gross Profit USD], [Estimated Revenue USD])",
+            "formatString": "0.0%",
+            "lineageTag": "4f9761df-1e90-444a-939e-afd9a353f54c"
+          },
+          {
+            "name": "Orders",
+            "expression": "DISTINCTCOUNT(FactSales[OrderNumber])",
+            "formatString": "#,0",
+            "lineageTag": "7149d074-f359-4690-b1cc-55ec7e5879df"
+          },
+          {
+            "name": "Units",
+            "expression": "SUM(FactSales[Quantity])",
+            "formatString": "#,0",
+            "lineageTag": "01aa24cf-bc6d-4148-a699-fc6f8a04a270"
+          },
+          {
+            "name": "Sales Lines",
+            "expression": "COUNTROWS(FactSales)",
+            "formatString": "#,0",
+            "lineageTag": "d3fd7521-cafb-474e-8a15-1d2c50e64f28"
+          },
+          {
+            "name": "Active Customers",
+            "expression": "DISTINCTCOUNT(FactSales[CustomerKey])",
+            "formatString": "#,0",
+            "lineageTag": "fb9bcab6-f30e-4400-b757-1f03f2639444"
+          },
+          {
+            "name": "Average Order Value USD",
+            "expression": "DIVIDE([Estimated Revenue USD], [Orders])",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "acd725a6-77b1-4c37-9ff1-0baa1a863170"
+          },
+          {
+            "name": "Units per Order",
+            "expression": "DIVIDE([Units], [Orders])",
+            "formatString": "0.00",
+            "lineageTag": "91b92773-8e28-42dd-b494-04f1cce5746b"
+          },
+          {
+            "name": "Revenue per Customer USD",
+            "expression": "DIVIDE([Estimated Revenue USD], [Active Customers])",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "0e470ac2-e982-48c8-af3c-b2842aa1d24b"
+          },
+          {
+            "name": "Delivered Lines",
+            "expression": "COUNT(FactSales[DeliveryDays])",
+            "formatString": "#,0",
+            "lineageTag": "f44a8c29-92a7-4098-95a3-b1b29cb31dd0"
+          },
+          {
+            "name": "Delivery Days Sum",
+            "expression": "SUM(FactSales[DeliveryDays])",
+            "formatString": "#,0",
+            "lineageTag": "80d324d0-2a53-42c1-9a5e-62e1ecfa53f4"
+          },
+          {
+            "name": "Average Delivery Days per Line",
+            "expression": "DIVIDE([Delivery Days Sum], [Delivered Lines])",
+            "formatString": "0.00",
+            "lineageTag": "5c9e47df-bcef-483b-93bb-891dbddfde21"
+          },
+          {
+            "name": "Online Revenue USD",
+            "expression": "CALCULATE([Estimated Revenue USD], KEEPFILTERS(DimStore[Channel] = \"Online\"))",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "76688bab-c1a8-4392-baaa-98ab1b9604c7"
+          },
+          {
+            "name": "Online Revenue Share",
+            "expression": "DIVIDE([Online Revenue USD], [Estimated Revenue USD])",
+            "formatString": "0.0%",
+            "lineageTag": "30a74633-48f4-43e9-8fd5-33e3cb0bf21e"
+          },
+          {
+            "name": "Revenue Previous Year USD",
+            "expression": "CALCULATE([Estimated Revenue USD], SAMEPERIODLASTYEAR(DimDate[Date]))",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "6e9bfd3c-940c-470d-8307-4a285aa9a114"
+          },
+          {
+            "name": "Revenue YoY",
+            "expression": "DIVIDE([Estimated Revenue USD] - [Revenue Previous Year USD], [Revenue Previous Year USD])",
+            "formatString": "0.0%",
+            "lineageTag": "1bd036d0-c3f4-4208-9539-0add65f5cf56"
+          },
+          {
+            "name": "Revenue YTD USD",
+            "expression": "TOTALYTD([Estimated Revenue USD], DimDate[Date])",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "9a89e94e-977e-425e-bd45-5923e15b65a4"
+          },
+          {
+            "name": "Repeat Customers",
+            "expression": "COUNTROWS(FILTER(VALUES(FactSales[CustomerKey]), CALCULATE(DISTINCTCOUNT(FactSales[OrderNumber])) > 1))",
+            "formatString": "#,0",
+            "lineageTag": "53e609fc-823b-4b9d-bd18-5a2b49ca12e2"
+          },
+          {
+            "name": "Repeat Customer Rate",
+            "expression": "DIVIDE([Repeat Customers], [Active Customers])",
+            "formatString": "0.0%",
+            "lineageTag": "9dd0d891-a6c5-4767-baf8-c83e09e652ae"
+          },
+          {
+            "name": "Scenario Revenue USD",
+            "expression": "[Estimated Revenue USD] * (1 + SELECTEDVALUE(PriceChange[Change], 0)) * (1 + SELECTEDVALUE(VolumeChange[Change], 0))",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "838b6942-948b-4c33-8b83-2d154c4d1d49"
+          },
+          {
+            "name": "Scenario COGS USD",
+            "expression": "[Estimated COGS USD] * (1 + SELECTEDVALUE(CostChange[Change], 0)) * (1 + SELECTEDVALUE(VolumeChange[Change], 0))",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "46d7d6b0-8529-4d8d-8fe8-ae3055a55600"
+          },
+          {
+            "name": "Scenario Profit USD",
+            "expression": "[Scenario Revenue USD] - [Scenario COGS USD]",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "8fb8b9af-84da-4243-9e2e-8f3ce1cbf546"
+          },
+          {
+            "name": "Scenario Margin",
+            "expression": "DIVIDE([Scenario Profit USD], [Scenario Revenue USD])",
+            "formatString": "0.0%",
+            "lineageTag": "7d7e085e-3555-4061-a585-ba3ae6b2539f"
+          },
+          {
+            "name": "Scenario Profit Change",
+            "expression": "DIVIDE([Scenario Profit USD] - [Estimated Gross Profit USD], [Estimated Gross Profit USD])",
+            "formatString": "0.0%",
+            "lineageTag": "05409ba7-f17a-4596-a37a-67faea4d75b3"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactSales",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\FactSales.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"OrderNumber\", Int64.Type}, {\"LineItem\", Int64.Type}, {\"OrderDate\", type date}, {\"DeliveryDate\", type date}, {\"CustomerKey\", Int64.Type}, {\"StoreKey\", Int64.Type}, {\"ProductKey\", Int64.Type}, {\"Quantity\", Int64.Type}, {\"CurrencyCode\", type text}, {\"Exchange\", type number}, {\"UnitPriceUSD\", type number}, {\"UnitCostUSD\", type number}, {\"EstimatedRevenueUSD\", type number}, {\"EstimatedCOGSUSD\", type number}, {\"EstimatedGrossProfitUSD\", type number}, {\"EstimatedRevenueLocal\", type number}, {\"DeliveryDays\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimCustomer",
+        "columns": [
+          {
+            "name": "CustomerKey",
+            "dataType": "int64",
+            "lineageTag": "fdc0b9ff-8aaf-4b6a-8a61-6067aa15c296",
+            "sourceColumn": "CustomerKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gender",
+            "dataType": "string",
+            "lineageTag": "7618d945-3d18-40db-a19b-6dd7aa453c7f",
+            "sourceColumn": "Gender",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Country",
+            "dataType": "string",
+            "lineageTag": "5e46cea3-4260-440d-a244-2d5ad7af49c1",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Continent",
+            "dataType": "string",
+            "lineageTag": "480ad9bf-1f53-4243-aa2e-beaaa0dbce91",
+            "sourceColumn": "Continent",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "AgeAtCutoff",
+            "dataType": "int64",
+            "lineageTag": "58cbdee1-22f7-47e3-bea4-a8a0f608e9ea",
+            "sourceColumn": "AgeAtCutoff",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "04581a59-08d8-4269-8ad1-fe53f88f5a3e",
+        "partitions": [
+          {
+            "name": "DimCustomer",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\DimCustomer.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"CustomerKey\", Int64.Type}, {\"Gender\", type text}, {\"Country\", type text}, {\"Continent\", type text}, {\"AgeAtCutoff\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimProduct",
+        "columns": [
+          {
+            "name": "ProductKey",
+            "dataType": "int64",
+            "lineageTag": "21c24752-f09f-4e86-b5a6-ff405750f372",
+            "sourceColumn": "ProductKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProductName",
+            "dataType": "string",
+            "lineageTag": "49e538e8-ae57-46e8-b8c0-b88b5ea64ad4",
+            "sourceColumn": "ProductName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Brand",
+            "dataType": "string",
+            "lineageTag": "f12c00c6-16e3-4340-8096-7df70a8e2d8a",
+            "sourceColumn": "Brand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Color",
+            "dataType": "string",
+            "lineageTag": "bfa73cf0-3c5c-4359-80a7-e10b9e158ffb",
+            "sourceColumn": "Color",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "UnitCostUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "0458a784-8e4e-4791-bf1f-f2d1d982bc9e",
+            "sourceColumn": "UnitCostUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "UnitPriceUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "fe349d9a-796a-4022-880b-cefa941e37ab",
+            "sourceColumn": "UnitPriceUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SubcategoryKey",
+            "dataType": "string",
+            "lineageTag": "a15e5237-300b-45fb-89a1-fe285c73689f",
+            "sourceColumn": "SubcategoryKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Subcategory",
+            "dataType": "string",
+            "lineageTag": "d9d2e2e0-007a-4f85-b930-2dc5245f2ce6",
+            "sourceColumn": "Subcategory",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CategoryKey",
+            "dataType": "string",
+            "lineageTag": "809566ba-4ed4-47e3-b2f2-2874c98468d3",
+            "sourceColumn": "CategoryKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "lineageTag": "c50ee08b-93e3-4721-86bd-7ab1d3b5bf42",
+            "sourceColumn": "Category",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "d2e28f7d-236a-4db4-8b4f-94e05ea4ca6e",
+        "partitions": [
+          {
+            "name": "DimProduct",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\DimProduct.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"ProductKey\", Int64.Type}, {\"ProductName\", type text}, {\"Brand\", type text}, {\"Color\", type text}, {\"UnitCostUSD\", type number}, {\"UnitPriceUSD\", type number}, {\"SubcategoryKey\", type text}, {\"Subcategory\", type text}, {\"CategoryKey\", type text}, {\"Category\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimStore",
+        "columns": [
+          {
+            "name": "StoreKey",
+            "dataType": "int64",
+            "lineageTag": "4d57258e-d2a5-4ea7-b556-be103b5bf41f",
+            "sourceColumn": "StoreKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Country",
+            "dataType": "string",
+            "lineageTag": "f5f73869-07ea-469d-855c-2fab62f343b0",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "State",
+            "dataType": "string",
+            "lineageTag": "bbf0803b-3e30-465d-b06d-5f68bdfc123c",
+            "sourceColumn": "State",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SquareMeters",
+            "dataType": "int64",
+            "lineageTag": "dd30133f-9491-4cf3-af92-e814ce54588f",
+            "sourceColumn": "SquareMeters",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "OpenDate",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "f5bf9fe5-5218-4546-9fd8-ccbb6d00af5c",
+            "sourceColumn": "OpenDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Channel",
+            "dataType": "string",
+            "lineageTag": "5816fdea-3272-482e-8798-34d549916525",
+            "sourceColumn": "Channel",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "b0b1efc4-29d7-4104-b4a9-75704b670ce1",
+        "partitions": [
+          {
+            "name": "DimStore",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\DimStore.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"StoreKey\", Int64.Type}, {\"Country\", type text}, {\"State\", type text}, {\"SquareMeters\", Int64.Type}, {\"OpenDate\", type date}, {\"Channel\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimDate",
+        "columns": [
+          {
+            "name": "Date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isKey": true,
+            "lineageTag": "af7c4c5e-8f47-4247-a8e6-773c216e0821",
+            "sourceColumn": "Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "lineageTag": "811cea7c-4076-4a94-8472-e6fe27b1011f",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "int64",
+            "lineageTag": "4ec2bf58-ae78-4e5c-9e29-0567f3489f01",
+            "sourceColumn": "Quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthNumber",
+            "dataType": "int64",
+            "lineageTag": "46675ccc-24d9-4a72-93e6-bff32bd972fc",
+            "sourceColumn": "MonthNumber",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthName",
+            "dataType": "string",
+            "lineageTag": "44b2ecd0-a6fa-4f52-8591-b56035c11117",
+            "sortByColumn": "MonthNumber",
+            "sourceColumn": "MonthName",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "YearMonth",
+            "dataType": "string",
+            "lineageTag": "42ece2e6-e096-4d05-b07e-f9df69300c02",
+            "sourceColumn": "YearMonth",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "IsObservedDate",
+            "dataType": "int64",
+            "lineageTag": "a11b3d38-c051-4033-a86b-59a4c1da62eb",
+            "sourceColumn": "IsObservedDate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month Start",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "dateTime",
+            "expression": "DATE(DimDate[Year], DimDate[MonthNumber], 1)",
+            "formatString": "General Date",
+            "isDataTypeInferred": true,
+            "lineageTag": "ba6a1664-477d-4648-828b-94f1b00e5197",
+            "summarizeBy": "none",
+            "type": "calculated"
+          }
+        ],
+        "dataCategory": "Time",
+        "lineageTag": "f016fd5c-174b-4f7b-8d1c-ce685b5c3f1d",
+        "partitions": [
+          {
+            "name": "DimDate",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\DimDate.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Date\", type date}, {\"Year\", Int64.Type}, {\"Quarter\", Int64.Type}, {\"MonthNumber\", Int64.Type}, {\"MonthName\", type text}, {\"YearMonth\", type text}, {\"IsObservedDate\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CustomerRFM",
+        "columns": [
+          {
+            "name": "CustomerKey",
+            "dataType": "int64",
+            "lineageTag": "ea0048e2-03b6-4c47-a814-5dbd0ae58501",
+            "sourceColumn": "CustomerKey",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "LastOrder",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "15c14370-3229-4f75-b97e-374aed0d8f44",
+            "sourceColumn": "LastOrder",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RecencyDays",
+            "dataType": "int64",
+            "lineageTag": "2a4db257-27c7-47b3-ab79-3fa38806d0c6",
+            "sourceColumn": "RecencyDays",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DistinctOrders",
+            "dataType": "int64",
+            "lineageTag": "7dd03841-6919-4b04-bfdc-f7bc72daa28f",
+            "sourceColumn": "DistinctOrders",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RevenueUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "6cf4344f-57bc-4949-a41d-a5a74ff4436c",
+            "sourceColumn": "RevenueUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ProfitUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "281b67a3-9fbf-4905-bf5a-34e2285d52cf",
+            "sourceColumn": "ProfitUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RScore",
+            "dataType": "int64",
+            "lineageTag": "167e13c9-7d59-4567-a3da-63345a2e7de9",
+            "sourceColumn": "RScore",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "FScore",
+            "dataType": "int64",
+            "lineageTag": "5a481b14-dbbb-4070-80cc-3a53b0a84629",
+            "sourceColumn": "FScore",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MScore",
+            "dataType": "int64",
+            "lineageTag": "400a0564-801d-41e7-b828-644b91fa68de",
+            "sourceColumn": "MScore",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Segment",
+            "dataType": "string",
+            "lineageTag": "e161df95-c8c6-43e7-a4d3-d7f372eb9f82",
+            "sourceColumn": "Segment",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "661d2f6f-3714-46da-8252-1aa12bf49fdf",
+        "measures": [
+          {
+            "name": "RFM Customers",
+            "expression": "COUNTROWS(CustomerRFM)",
+            "formatString": "#,0",
+            "lineageTag": "dd907259-cf70-4972-93f8-4a7a62c65fd1"
+          },
+          {
+            "name": "RFM Revenue USD",
+            "expression": "SUM(CustomerRFM[RevenueUSD])",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "7889c576-decb-4893-901e-7a7e895331f4"
+          },
+          {
+            "name": "RFM Profit USD",
+            "expression": "SUM(CustomerRFM[ProfitUSD])",
+            "formatString": "$#,0.00;($#,0.00)",
+            "lineageTag": "b0eb10e7-2ca5-4e3f-af52-56c23a81cfd7"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "CustomerRFM",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\CustomerRFM.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"CustomerKey\", Int64.Type}, {\"LastOrder\", type date}, {\"RecencyDays\", Int64.Type}, {\"DistinctOrders\", Int64.Type}, {\"RevenueUSD\", type number}, {\"ProfitUSD\", type number}, {\"RScore\", Int64.Type}, {\"FScore\", Int64.Type}, {\"MScore\", Int64.Type}, {\"Segment\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CohortLong",
+        "columns": [
+          {
+            "name": "Cohort",
+            "dataType": "string",
+            "lineageTag": "78ce4132-86f2-443d-a884-2417a8891087",
+            "sourceColumn": "Cohort",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthOffset",
+            "dataType": "int64",
+            "lineageTag": "0cae10ba-7049-4eac-abcf-d4afdad8ae91",
+            "sourceColumn": "MonthOffset",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "CohortSize",
+            "dataType": "int64",
+            "lineageTag": "2eb0055e-fbab-4336-b273-a8575d808fdb",
+            "sourceColumn": "CohortSize",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RetainedCustomers",
+            "dataType": "int64",
+            "lineageTag": "afab0be5-97fe-4e83-8445-b55a39ffaa28",
+            "sourceColumn": "RetainedCustomers",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "82d1dc0f-e1ee-4b0a-a32e-88e3f7242b42",
+        "measures": [
+          {
+            "name": "Cohort Retention",
+            "expression": "DIVIDE(SUM(CohortLong[RetainedCustomers]), SUM(CohortLong[CohortSize]))",
+            "formatString": "0.0%",
+            "lineageTag": "109e105b-2732-43a3-b7a9-ec1e227f7f00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "CohortLong",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\CohortLong.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Cohort\", type text}, {\"MonthOffset\", Int64.Type}, {\"CohortSize\", Int64.Type}, {\"RetainedCustomers\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "MonthlyHistory",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "string",
+            "lineageTag": "3a960a25-c4ed-4d2b-807e-92125c109a5f",
+            "sourceColumn": "Month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstimatedRevenueUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "b4ad8eb9-e2e8-4cd4-a7df-6c09293e6591",
+            "sourceColumn": "EstimatedRevenueUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EstimatedCOGSUSD",
+            "dataType": "double",
+            "formatString": "$#,0.00",
+            "lineageTag": "5e299395-2cd9-4427-b1bc-e3aa1370a404",
+            "sourceColumn": "EstimatedCOGSUSD",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Units",
+            "dataType": "int64",
+            "lineageTag": "1e46877a-6f0e-45b2-93cd-77eb580117aa",
+            "sourceColumn": "Units",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "ba028ad8-92cb-476e-a423-318155e178f9",
+        "partitions": [
+          {
+            "name": "MonthlyHistory",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\MonthlyHistory.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Month\", type text}, {\"EstimatedRevenueUSD\", type number}, {\"EstimatedCOGSUSD\", type number}, {\"Units\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "PriceChange",
+        "columns": [
+          {
+            "name": "Change",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "e9e76bce-e5e6-4bc1-8795-6bf480e94b2b",
+            "sourceColumn": "Change",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "593f82a2-29ff-465a-b816-0e2dd12236d9",
+        "partitions": [
+          {
+            "name": "PriceChange",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\PriceChange.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Change\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "VolumeChange",
+        "columns": [
+          {
+            "name": "Change",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "8f042e1c-0180-4074-a7c3-5d203f25f8d1",
+            "sourceColumn": "Change",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "41df21cd-e9a9-4549-a5e5-d0fac7cbbd97",
+        "partitions": [
+          {
+            "name": "VolumeChange",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\VolumeChange.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Change\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CostChange",
+        "columns": [
+          {
+            "name": "Change",
+            "dataType": "double",
+            "formatString": "0%",
+            "lineageTag": "f8a90bfd-4b4d-4392-933c-602dfcadb44e",
+            "sourceColumn": "Change",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "884298e7-0a75-457f-96d6-41d9e9eb4baa",
+        "partitions": [
+          {
+            "name": "CostChange",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"\\CostChange.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Headers, {{\"Change\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

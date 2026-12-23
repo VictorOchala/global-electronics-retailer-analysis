@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "847a69208bff5f38aa60",
+  "displayName": "04 Channel and delivery",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

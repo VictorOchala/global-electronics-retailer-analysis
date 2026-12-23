@@ -1,0 +1,21 @@
+{
+  "status_counts": {
+    "PASS": 48,
+    "INFO": 6,
+    "PENDING": 4
+  },
+  "controls_cents_and_counts": {
+    "revenue": 5575547959,
+    "cost": 2309279121,
+    "profit": 3266268838,
+    "units": 197757,
+    "orders": 26326,
+    "customers": 11887,
+    "rows": 62884
+  },
+  "forecast_wape": {
+    "Naive": 0.45002179481516197,
+    "Seasonal naive": 1.1385307922555814,
+    "Trailing 3 mean": 0.5102626179723373
+  }
+}

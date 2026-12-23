@@ -1,0 +1,59 @@
+Scope,Check,Status,Expected,Actual
+Data,Unique source order lines,PASS,62884,62884
+Data,Unique processed order lines,PASS,62884,62884
+Data,Source-to-fact field discrepancies,PASS,{},{}
+Data,Fact row count,PASS,62884,62884
+Cross-phase,Phase 3 fact identical to Phase 2,PASS,427174ff2721294219c185467ab165707a7e1df1fd7fdf543ca18ba84fe939a8,427174ff2721294219c185467ab165707a7e1df1fd7fdf543ca18ba84fe939a8
+Cross-phase,Phase 7 fact identical to Phase 2,PASS,427174ff2721294219c185467ab165707a7e1df1fd7fdf543ca18ba84fe939a8,427174ff2721294219c185467ab165707a7e1df1fd7fdf543ca18ba84fe939a8
+Cross-phase,Phase 8 fact identical to Phase 2,PASS,427174ff2721294219c185467ab165707a7e1df1fd7fdf543ca18ba84fe939a8,427174ff2721294219c185467ab165707a7e1df1fd7fdf543ca18ba84fe939a8
+Cross-phase,Phase 8 rows,PASS,62884,62884
+Cross-phase,Phase 8 orders,PASS,26326,26326
+Cross-phase,Phase 8 units,PASS,197757,197757
+Cross-phase,Phase 8 customers,PASS,11887,11887
+Cross-phase,Phase 8 revenue,PASS,5575547959,5575547959
+Cross-phase,Phase 8 cost,PASS,2309279121,2309279121
+Cross-phase,Phase 8 profit,PASS,3266268838,3266268838
+Cross-phase,Phase 4 annual 2016,PASS,"[694679356, 283979309, 21761]","[694679356, 283979309, 21761]"
+Cross-phase,Phase 4 annual 2017,PASS,"[742142227, 308435821, 24798]","[742142227, 308435821, 24798]"
+Cross-phase,Phase 4 annual 2018,PASS,"[1278896066, 532399955, 44498]","[1278896066, 532399955, 44498]"
+Cross-phase,Phase 4 annual 2019,PASS,"[1826438248, 756664358, 68440]","[1826438248, 756664358, 68440]"
+Cross-phase,Phase 4 annual 2020,PASS,"[929463214, 384717199, 34463]","[929463214, 384717199, 34463]"
+Cross-phase,Phase 4 annual 2021,PASS,"[103928848, 43082479, 3797]","[103928848, 43082479, 3797]"
+Data,RFM unique customer coverage,PASS,11887,11887
+Data,RFM financial/order/date discrepancies,PASS,0,0
+Data,Cohort cell discrepancies (partial last month excluded),PASS,0,0
+Data,Complete forecast months,PASS,61,61
+Data,Monthly history discrepancies,PASS,0,0
+Data,Forecast WAPE discrepancies,PASS,0,0
+Data,Forecast selected model,PASS,Naive,Naive
+Data,Dashboard cube row discrepancies (all breakdowns),PASS,0,0
+Data,Dashboard cube unique keys,PASS,522,522
+Files,Phase 2 ZIP integrity,PASS,None,None
+Workbook,Phase 2 cached Excel error cells,PASS,0,0
+Workbook,Phase 2 formula cache coverage,INFO,128,0 missing cached values
+Files,Phase 3 ZIP integrity,PASS,None,None
+Workbook,Phase 3 cached Excel error cells,PASS,0,0
+Workbook,Phase 3 formula cache coverage,INFO,271,1 missing cached values
+Files,Phase 4 ZIP integrity,PASS,None,None
+Workbook,Phase 4 cached Excel error cells,PASS,0,0
+Workbook,Phase 4 formula cache coverage,INFO,599,0 missing cached values
+Files,Phase 5 ZIP integrity,PASS,None,None
+Workbook,Phase 5 cached Excel error cells,PASS,0,0
+Workbook,Phase 5 formula cache coverage,INFO,5134,0 missing cached values
+Files,Phase 6 ZIP integrity,PASS,None,None
+Workbook,Phase 6 cached Excel error cells,PASS,0,0
+Workbook,Phase 6 formula cache coverage,INFO,162,0 missing cached values
+Files,Phase 7 ZIP integrity,PASS,None,None
+Workbook,Phase 7 cached Excel error cells,PASS,0,0
+Workbook,Phase 7 formula cache coverage,INFO,84,0 missing cached values
+Files,Phase 8 ZIP integrity,PASS,None,None
+Power BI,Power BI relationship endpoint discrepancies,PASS,0,0
+Power BI,Power BI relationships,PASS,4,4
+Power BI,Power BI measures,PASS,30,30
+Power BI,Power BI visuals,PASS,38,38
+Power BI,Power BI pages,PASS,5,5
+Power BI,Power BI visual field reference discrepancies,PASS,[],[]
+Desktop,Excel recalculation and chart rendering,PENDING,Native application verification,Open all workbooks; force recalculation; test filters and scenario inputs
+Desktop,"Power BI open, refresh and DAX execution",PENDING,Native application verification,"Configure paths, open PBIP, refresh, compare cards and filter results"
+Desktop,Cross-platform live integration,PENDING,Native application verification,Shared CSVs only; verify refreshable connections manually
+Desktop,Public data redistribution permission,PENDING,Native application verification,Verify source licence before publishing

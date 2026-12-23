@@ -1,0 +1,74 @@
+{
+  "cutoff": "2021-02-20",
+  "active_customers": 11887,
+  "repeat_customers": 7272,
+  "threshold_products": 670,
+  "sold_products": 2492,
+  "recency_thresholds": [
+    343.0,
+    432.0,
+    605.0,
+    876.0
+  ],
+  "monetary_thresholds": [
+    849.1140000000001,
+    2160.982,
+    4076.3779999999992,
+    7495.8340000000035
+  ],
+  "segments": {
+    "Other single order": [
+      3113,
+      4344565.370000023,
+      2477477.3299999926,
+      3113
+    ],
+    "Champions": [
+      1785,
+      18794723.919999976,
+      11055143.310000021,
+      7589
+    ],
+    "Repeat customers": [
+      4557,
+      18843229.13000007,
+      10952168.680000002,
+      11624
+    ],
+    "At risk high value": [
+      1402,
+      11766722.040000012,
+      6998784.990000004,
+      2970
+    ],
+    "Recent single order": [
+      1030,
+      2006239.1299999934,
+      1179114.0700000017,
+      1030
+    ]
+  },
+  "eligible_stores": 53,
+  "checks": [
+    [
+      "Revenue vs customer aggregation",
+      55755479.59,
+      55755479.589999996
+    ],
+    [
+      "Profit vs product aggregation",
+      32662688.38,
+      32662688.380000003
+    ],
+    [
+      "Segment customer count",
+      11887,
+      11887
+    ],
+    [
+      "Cohort customer count",
+      11887,
+      11887
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+# Local datasets, secrets, caches and intermediate artifacts
+**/data/
+**/.pbi/
+**/__pycache__/
+*.xlsx
+!excel/Retail_Executive_Dashboard.xlsx
+*.xlsm
+*.pbix
+*.zip
+.env
+PRIVATE_WORKING_COPY/
