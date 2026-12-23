@@ -7,5 +7,5 @@
 - [x] Owner reports completing final local opening checks. The Excel workbook downloaded from GitHub opened successfully in Protected View. A fresh independent setup and refresh of the public Power BI project has not been verified; see [DESKTOP_TEST_RESULTS.md](DESKTOP_TEST_RESULTS.md) and [REPRODUCE.md](REPRODUCE.md).
 - [x] Owner reviewed attribution and agreed to retain the existing dataset attribution without applying a blanket repository licence. Raw datasets and private working files remain excluded.
 - [x] Private GitHub repository created and prepared contents uploaded (not the ZIP). README presentation, Excel download, five Power BI image links and eight supporting document links checked.
-- [ ] Confirm the Power BI project source link opens the intended project folder and complete the final publication readiness review.
+- [x] Power BI project source link verified, sanitised DataFolder placeholder confirmed and final publication readiness review completed.
 - [ ] Change repository visibility to public and verify access while signed out.
