@@ -8,4 +8,4 @@
 - [x] Owner reviewed attribution and agreed to retain the existing dataset attribution without applying a blanket repository licence. Raw datasets and private working files remain excluded.
 - [x] Private GitHub repository created and prepared contents uploaded (not the ZIP). README presentation, Excel download, five Power BI image links and eight supporting document links checked.
 - [x] Power BI project source link verified, sanitised DataFolder placeholder confirmed and final publication readiness review completed.
-- [ ] Change repository visibility to public and verify access while signed out.
+- [x] Repository published publicly, anonymous access verified in Chrome Incognito, professional repository name confirmed and GitHub Desktop connection checked.
