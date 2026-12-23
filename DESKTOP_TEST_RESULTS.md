@@ -19,7 +19,7 @@ Evidence: owner-provided Windows Excel and Power BI Desktop screenshots in the p
 ## Remaining limitations
 
 - Five planned Excel tests covered the final dashboard only, not every intermediate workbook or all 18 filter combinations. Invalid scenario inputs are not blocked; the two input cells may have inconsistent formatting in the saved copy. Some category labels are truncated.
-- No controlled source-change refresh test, exhaustive DAX test or clean reopen of the sanitised public copies has been observed. The published Power BI definition requires local configuration and data preparation.
+- No controlled source-change refresh test or exhaustive DAX test has been observed. The owner reports completing final local opening checks before publication. The Excel workbook downloaded from GitHub was observed opening successfully in Protected View; this was an access and opening check, not a repeat of the functionality tests. A fresh installation and refresh of the public Power BI project has not been independently verified. The published Power BI definition requires local configuration and data preparation.
 - Screenshots are cropped excerpts from actual sessions, not generated previews. Some show selected test scenarios; not all represent the saved default state.
 - Original development documentation records historical draft status and does not supersede this summary.
 
